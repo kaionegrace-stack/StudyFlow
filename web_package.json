@@ -1,0 +1,24 @@
+{
+  "name": "studyflow-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0",
+    "axios": "^1.4.0",
+    "clsx": "^1.2.1",
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "stripe": "^12.0.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "eslint": "8.0.0"
+  }
+}
